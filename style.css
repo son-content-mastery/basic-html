@@ -1,0 +1,72 @@
+/* CSS: change the appearance of the existing HTML */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #243041;
+    background: #f5f7fa;
+    line-height: 1.6;
+}
+
+header {
+    background: white;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+nav a {
+    margin-right: 20px;
+    color: #243041;
+    text-decoration: none;
+}
+
+.hero {
+    padding: 70px 8%;
+    background: #172b45;
+    color: white;
+}
+
+h1 { font-size: 42px; margin: 0 0 12px; line-height: 1.2; }
+
+button {
+    padding: 12px 24px;
+    background: #b51f35;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover { background: #89162a; }
+button:focus-visible, a:focus-visible { outline: 3px solid #d97706; outline-offset: 4px; }
+
+.services { padding: 36px 8% 48px; }
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.service-card h3 { margin-top: 0; }
+
+footer { padding: 20px 8%; background: #e2e8f0; font-size: 14px; }
+
+@media (max-width: 700px) {
+    .service-grid { grid-template-columns: 1fr; }
+    h1 { font-size: 32px; }
+}

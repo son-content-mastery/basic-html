@@ -1,0 +1,3 @@
+Informational intent --> เพื่อหาข้อมูล
+Commercial intent --> คนเสิร์ชเพื่อเปรียบเทียบราคา สินค้าหรือบริการ
+Navigational intent --> เสิร์ชเพื่อนำทางเข้าเว็บนั้น
